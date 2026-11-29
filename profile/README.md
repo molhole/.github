@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="banner.png" alt="mol: self-hosted computers your team and its agents share" width="100%">
+  <img src="banner.png" alt="mol: self-hosted agents that work on their own desktop or in your browser" width="100%">
 </p>
